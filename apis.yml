@@ -1,0 +1,31 @@
+aid: upvotepulse-com
+name: UpvotePulse
+description: 'UpvotePulse is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/upvotepulse-com/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-29'
+modified: '2026-12-29'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://upvotepulse.com/
+- type: Documentation
+  url: https://upvotepulse.com/docs/
+x-submission-notes: 'Kin 12-29: LIST. OWNER SUBMISSION. Read-only API for public Reddit posts, comments
+  and search, plus monitors, webhooks and Atom feeds. Say plainly that it is independent and NOT affiliated
+  with Reddit, Inc. OpenAPI https://upvotepulse.com/openapi.json; MCP https://upvotepulse.com/mcp (7 tools
+  per the owner), card /.well-known/mcp/server-card.json; /.well-known/api-catalog; https://upvotepulse.com/llms.txt;
+  prices https://upvotepulse.com/api/pricing. Free developer tier, prepaid credit packs, x402.'
+x-submission-probe: 'probed 2026-12-29: OpenAPI 3.1.0, 15 paths; docs 200; MCP initialize 200'
